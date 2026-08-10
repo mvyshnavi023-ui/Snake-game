@@ -1,0 +1,15 @@
+RESET
+  ↓
+Snake starts at (4,4)
+  ↓
+Move RIGHT
+  ↓
+Food collision
+  ↓
+Score increases
+  ↓
+Move DOWN
+  ↓
+Move LEFT
+  ↓
+Continue game
